@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .move{
+        animation: moving 2s ease-in-out 3;
+        margin-top: 24%;
+
+    }
+    @keyframes moving{
+        0%{
+            transform: translateX(0%);
+        }
+        100%{
+            transform: translateX(100%);
+        }
+    }
+    .road{
+        width: 100%;
+        height: 100px;
+        background: linear-gradient(black,rgb(166, 164,164));
+    }
+    .img{
+        width: 150px;
+        height: 250px;
+    }
+</style>
+<body>
+    <div class="move">
+        <img src="https://img.magnific.com/premium-vector/cute-cartoon-dog-with-upright-ears-drives-colorful-turquoise-yellow-convertible-car-against_1034059-95996.jpg?semt=ais_hybrid&w=740&q=80" 
+        alt="">
+
+    </div>
+    <div class="road"></div>
+</body>
+</html>
